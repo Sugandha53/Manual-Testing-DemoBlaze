@@ -1,0 +1,1 @@
+Put your bug screenshots (BUG_01.png, BUG_02.png, etc.) in this screenshots folder.
