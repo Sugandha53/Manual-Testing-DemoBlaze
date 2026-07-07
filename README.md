@@ -20,11 +20,10 @@ To practice and demonstrate core manual QA skills — test case design, executio
 
 ## Summary of Results
 - **23 test cases executed** across Smoke, Sanity, and Regression levels
-- **20 Passed / 3 Failed**
-- **5 defects logged**, including:
-  - **High severity:** Checkout completes successfully even when all required fields (Name, Country, City, Card, Month, Year) are left blank — no client-side validation
-  - **Medium severity:** Credit card field accepts alphabetic characters instead of only numbers
-  - **Low severity:** Adding the same product twice creates a duplicate cart row instead of incrementing quantity (no quantity control exists)
+- **20 Passed / 2 Failed**
+- **2 defects logged**, including:
+   - **Medium severity:** Credit card field accepts alphabetic characters instead of only numbers
+   - **Low severity:** Adding the same product twice creates a duplicate cart row instead of incrementing quantity (no quantity control exists)
 
 ## How to reproduce
 1. Open https://www.demoblaze.com
@@ -36,4 +35,4 @@ Manual testing only — no automation framework — to focus on core testing fun
 
 ## Author
 Sugandha Rani
-[GitHub](https://github.com/Sugandha53) · [LinkedIn](#)
+[GitHub](https://github.com/Sugandha53) · 
