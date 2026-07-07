@@ -20,7 +20,7 @@ To practice and demonstrate core manual QA skills — test case design, executio
 
 ## Summary of Results
 - **23 test cases executed** across Smoke, Sanity, and Regression levels
-- **20 Passed / 2 Failed**
+- **21 Passed / 2 Failed**
 - **2 defects logged**, including:
    - **Medium severity:** Credit card field accepts alphabetic characters instead of only numbers
    - **Low severity:** Adding the same product twice creates a duplicate cart row instead of incrementing quantity (no quantity control exists)
